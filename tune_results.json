@@ -1,0 +1,29 @@
+{
+  "n_trials": 40,
+  "search_folds": 2,
+  "best_params": {
+    "objective": "binary",
+    "metric": "auc",
+    "boosting_type": "gbdt",
+    "max_depth": -1,
+    "scale_pos_weight": 3.970661087866109,
+    "max_cat_threshold": 32,
+    "n_jobs": -1,
+    "verbose": -1,
+    "random_state": 42,
+    "num_leaves": 93,
+    "min_child_samples": 99,
+    "learning_rate": 0.035797271823676396,
+    "feature_fraction": 0.8562950519589575,
+    "bagging_fraction": 0.9969072407729334,
+    "bagging_freq": 1,
+    "reg_alpha": 9.22925270251056,
+    "reg_lambda": 0.016079865602112872,
+    "min_split_gain": 0.09111517706085802,
+    "cat_smooth": 36.77386537122314
+  },
+  "final_cv_mean_auc": 0.9221823941151145,
+  "final_cv_std_auc": 0.0006089326407898809,
+  "baseline_mean_auc": 0.92118,
+  "baseline_std_auc": 0.00058
+}

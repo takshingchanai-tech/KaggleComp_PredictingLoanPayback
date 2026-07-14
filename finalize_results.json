@@ -1,0 +1,46 @@
+{
+  "fold_aucs": [
+    0.9229327594750482,
+    0.9226490815317814,
+    0.9213981038903241,
+    0.922392859777237,
+    0.9215391659011821
+  ],
+  "mean_auc": 0.9221823941151145,
+  "std_auc": 0.0006089326407898809,
+  "overall_oof_auc": 0.9221721548855224,
+  "top_features_by_gain": [
+    "employment_status",
+    "debt_to_income_ratio",
+    "credit_score",
+    "dti_x_rate",
+    "grade_ordinal",
+    "grade_subgrade",
+    "loan_amount",
+    "annual_income",
+    "interest_rate",
+    "debt_service_ratio"
+  ],
+  "best_params": {
+    "objective": "binary",
+    "metric": "auc",
+    "boosting_type": "gbdt",
+    "max_depth": -1,
+    "scale_pos_weight": 3.970661087866109,
+    "max_cat_threshold": 32,
+    "n_jobs": -1,
+    "verbose": -1,
+    "random_state": 42,
+    "num_leaves": 93,
+    "min_child_samples": 99,
+    "learning_rate": 0.035797271823676396,
+    "feature_fraction": 0.8562950519589575,
+    "bagging_fraction": 0.9969072407729334,
+    "bagging_freq": 1,
+    "reg_alpha": 9.22925270251056,
+    "reg_lambda": 0.016079865602112872,
+    "min_split_gain": 0.09111517706085802,
+    "cat_smooth": 36.77386537122314,
+    "n_estimators": 1000
+  }
+}
